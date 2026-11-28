@@ -86,13 +86,13 @@ In the project directory terminal, run:
 ```bash
 npm run dev
 ```
-Open the URL shown (usually `http://localhost:3000`) in your browser to experience the website!
+Open the URL shown (`http://localhost:3000/her-birthday/`) in your browser to experience the website!
 
 ### To build for deployment:
 ```bash
 npm run build
 ```
-The production-ready output will be in the `dist` folder. You can deploy it for free on **Vercel**, **Netlify**, or **GitHub Pages**!
+The production-ready output will be in the `dist` folder. When pushing to `main`, `.github/workflows/deploy.yml` automatically deploys the built site to GitHub Pages (with **Settings → Pages → Source** set to **GitHub Actions**).
 
 ---
 
