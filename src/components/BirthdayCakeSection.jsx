@@ -172,7 +172,7 @@ export const BirthdayCakeSection = () => {
           <div className="relative z-0 w-64 sm:w-72 h-18 bg-gradient-to-b from-rose-200 to-rose-300 rounded-2xl shadow-md border-b-4 border-rose-400 -mt-2 flex items-center justify-around px-4">
             <span className="text-sm font-cursive text-burgundy-light font-bold">Happy Birthday</span>
             <span className="text-rose-600 font-bold">❤️</span>
-            <span className="text-sm font-cursive text-burgundy-light font-bold">My Angel</span>
+            <span className="text-sm font-cursive text-burgundy-light font-bold">{siteConfig.nickname ? `${siteConfig.herName} (${siteConfig.nickname})` : siteConfig.herName}</span>
           </div>
 
           {/* CAKE TIER 3 (Bottom Layer) */}

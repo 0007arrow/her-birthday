@@ -18,9 +18,10 @@ export const siteConfig = {
   // -----------------------------------------------------------------------
   // 1. GENERAL & HERO INFORMATION
   // -----------------------------------------------------------------------
-  herName: "My Beautiful Angel", // ✏️ CHANGE TO HER REAL NAME OR SWEET NICKNAME (e.g. "Sophia", "Aria", "Sweetheart")
-  nicknames: ["My Love", "My Soulmate", "My Safe Place", "My Everything", "The Prettiest Girl in the World"],
-  birthdayDate: "November 28", // ✏️ CHANGE TO HER BIRTHDAY
+  herName: "Azra",
+  nickname: "Boki",
+  nicknames: ["Boki", "My Boki ❤️", "My Love", "My Soulmate", "My Safe Place", "My Everything", "The Prettiest Girl in the World"],
+  birthdayDate: "November 29",
   
   hero: {
     badge: "A SPECIAL DAY FOR THE MOST SPECIAL PERSON",
@@ -256,7 +257,7 @@ export const siteConfig = {
   letter: {
     waxSealInitials: "Forever & Always",
     date: "On your special birthday",
-    salutation: "My Dearest, Most Precious Girl,",
+    salutation: "My Dearest Azra (My Boki),",
     paragraphs: [
       "As I sit down to write this, words feel too small to capture how much you truly mean to me. If I could hand you one superpower today, it would be the ability to see yourself through my eyes—because only then would you understand how utterly breathtaking, bright, and irreplaceable you are.",
       "You came into my life like a soft morning light, quietly turning ordinary moments into poetry. From our quiet late-night conversations to the silly laughter we share over nothing, you have given my world a warmth that I never knew was missing.",

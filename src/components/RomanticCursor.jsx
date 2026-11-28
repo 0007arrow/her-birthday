@@ -26,13 +26,15 @@ export const RomanticCursor = () => {
 
       // Check if hovering over clickable element
       const target = e.target;
-      const isClickable = 
-        target.tagName === 'BUTTON' ||
-        target.tagName === 'A' ||
-        target.closest('button') ||
-        target.closest('a') ||
-        target.getAttribute('role') === 'button' ||
-        target.classList.contains('cursor-pointer');
+      const element = target instanceof Element ? target : target?.parentElement;
+      const isClickable = element ? (
+        element.tagName === 'BUTTON' ||
+        element.tagName === 'A' ||
+        element.closest?.('button') ||
+        element.closest?.('a') ||
+        element.getAttribute?.('role') === 'button' ||
+        element.classList?.contains('cursor-pointer')
+      ) : false;
       
       setIsPointer(!!isClickable);
 
