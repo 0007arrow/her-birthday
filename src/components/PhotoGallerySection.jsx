@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { X, ChevronLeft, ChevronRight, Camera, Heart, Sparkles, ZoomIn } from 'lucide-react';
 import { siteConfig } from '../config/siteContent';
 import { romanticAudio } from '../utils/audio';
+import { resolveAssetUrl } from '../utils/assets';
 
 /**
  * SECTION 2: Her Photo Gallery
@@ -115,7 +116,7 @@ export const PhotoGallerySection = () => {
               {/* Image Frame */}
               <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-rose-50 mb-4">
                 <img
-                  src={item.image}
+                  src={resolveAssetUrl(item.image)}
                   alt={item.caption}
                   className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                   onError={(e) => {
@@ -211,7 +212,7 @@ export const PhotoGallerySection = () => {
               {/* Photo View */}
               <div className="relative flex-1 bg-black/90 flex items-center justify-center overflow-hidden max-h-[65vh]">
                 <img
-                  src={selectedPhoto.image}
+                  src={resolveAssetUrl(selectedPhoto.image)}
                   alt={selectedPhoto.caption}
                   className="max-h-[65vh] w-auto max-w-full object-contain"
                   onError={(e) => {

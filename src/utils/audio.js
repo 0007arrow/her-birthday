@@ -9,6 +9,7 @@
  */
 
 import { siteConfig } from '../config/siteContent';
+import { resolveAssetUrl } from './assets';
 
 class RomanticAudioEngine {
   constructor() {
@@ -44,7 +45,7 @@ class RomanticAudioEngine {
     }
 
     if (siteConfig.audio.url && !this.htmlAudio) {
-      this.htmlAudio = new Audio(siteConfig.audio.url);
+      this.htmlAudio = new Audio(resolveAssetUrl(siteConfig.audio.url));
       this.htmlAudio.loop = true;
       this.htmlAudio.volume = 0.5;
     }

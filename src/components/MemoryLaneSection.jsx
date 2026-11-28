@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Heart, Calendar, Sparkles, MapPin } from 'lucide-react';
 import { siteConfig } from '../config/siteContent';
+import { resolveAssetUrl } from '../utils/assets';
 
 /**
  * SECTION 5: Our Memory Lane
@@ -110,7 +111,7 @@ export const MemoryLaneSection = () => {
                       {item.image && (
                         <div className="relative aspect-[16/9] rounded-2xl overflow-hidden bg-rose-50 shadow-inner">
                           <img
-                            src={item.image}
+                            src={resolveAssetUrl(item.image)}
                             alt={item.title}
                             className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                             onError={(e) => {
